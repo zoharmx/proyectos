@@ -47,7 +47,10 @@ export const useProjects = (userId: string | undefined) => {
               ...p,
               date: p.date?.toDate() || new Date(),
             })),
-            stages: data.stages || [],
+            stages: data.stages?.map((s: any) => ({
+              ...s,
+              completedAt: s.completedAt?.toDate(),
+            })) || [],
           } as Project;
         });
         setProjects(projectsData);
