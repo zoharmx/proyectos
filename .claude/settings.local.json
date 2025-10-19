@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run build:*)",
+      "Bash(firebase --version)",
+      "Bash(firebase projects:list)",
+      "Bash(firebase deploy --only hosting)",
+      "Bash(git add .)",
+      "Bash(del \".git\\index.lock\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
